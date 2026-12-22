@@ -1,0 +1,1351 @@
+{
+  "profiles": {
+    "L": {
+      "title": "172L · 1971",
+      "units": "MPH",
+      "note": "Check the altitude-dependent RPM ceiling in §IV.",
+      "speeds": [
+        [
+          "Nosewheel lift",
+          "60"
+        ],
+        [
+          "Initial climb",
+          "75–85"
+        ],
+        [
+          "Obstacle clearance · max performance",
+          "68"
+        ],
+        [
+          "En route climb",
+          "80–90"
+        ],
+        [
+          "Approach · clean",
+          "70–80"
+        ],
+        [
+          "Approach · flaps down",
+          "65–75"
+        ]
+      ],
+      "power": [
+        [
+          "Run-up",
+          "1,700 RPM"
+        ],
+        [
+          "Takeoff / climb",
+          "Full throttle"
+        ],
+        [
+          "Cruise · subject to §IV",
+          "2,200–2,700 RPM"
+        ]
+      ],
+      "links": [
+        [
+          25,
+          "172L · §§I, IV"
+        ]
+      ]
+    },
+    "M": {
+      "title": "172M · 1975 reference",
+      "units": "MPH",
+      "note": "Confirm the airspeed indicator units and model year. Do not apply to a knots-only aircraft.",
+      "speeds": [
+        [
+          "Nosewheel lift",
+          "60"
+        ],
+        [
+          "Initial climb",
+          "75–85"
+        ],
+        [
+          "Obstacle clearance · max performance",
+          "68"
+        ],
+        [
+          "En route climb",
+          "80–90"
+        ],
+        [
+          "Approach · clean",
+          "70–80"
+        ],
+        [
+          "Approach · flaps down",
+          "65–75"
+        ]
+      ],
+      "power": [
+        [
+          "Takeoff / climb",
+          "Full throttle"
+        ],
+        [
+          "Cruise · ≤75%",
+          "2,200–2,700 RPM"
+        ]
+      ],
+      "links": [
+        [
+          75,
+          "172M · 1975 manual"
+        ]
+      ]
+    },
+    "M76": {
+      "title": "172M · 1976",
+      "units": "KIAS",
+      "note": "2300 lb reference. Vx and Vy with flaps up. Confirm aircraft limits and loading.",
+      "speeds": [
+        [
+          "Nosewheel lift",
+          "55"
+        ],
+        [
+          "Initial climb · normal",
+          "70–80"
+        ],
+        [
+          "Max performance at 50 ft",
+          "59"
+        ],
+        [
+          "Approach · clean",
+          "60–70"
+        ],
+        [
+          "Approach · 40°",
+          "55–65"
+        ],
+        [
+          "Short field · full flaps",
+          "60"
+        ],
+        [
+          "Go-around · 20°",
+          "55"
+        ]
+      ],
+      "power": [
+        [
+          "Run-up · AAFC",
+          "1,700 RPM"
+        ],
+        [
+          "Takeoff / climb",
+          "Full throttle"
+        ],
+        [
+          "Cruise · recommended ≤75%",
+          "2,200–2,700 RPM"
+        ]
+      ],
+      "links": [
+        [
+          76,
+          "172M · §4, knots edition"
+        ]
+      ],
+      "climb": {
+        "labels": [
+          "Sea level",
+          "10,000 ft"
+        ],
+        "vx": [
+          "64",
+          "62"
+        ],
+        "vy": [
+          "78",
+          "68"
+        ]
+      }
+    },
+    "P": {
+      "title": "172P",
+      "units": "KIAS",
+      "note": "2400 lb reference. Vx and Vy with flaps up. Confirm aircraft limits and loading.",
+      "speeds": [
+        [
+          "Nosewheel lift",
+          "55"
+        ],
+        [
+          "Initial climb · normal",
+          "70–80"
+        ],
+        [
+          "Short field · 10° at 50 ft",
+          "56"
+        ],
+        [
+          "Approach · clean",
+          "65–75"
+        ],
+        [
+          "Approach · 30°",
+          "60–70"
+        ],
+        [
+          "Short field · full flaps",
+          "61"
+        ],
+        [
+          "Go-around · 20°",
+          "55"
+        ],
+        [
+          "Flap extension · 0–10°",
+          "Below 110"
+        ],
+        [
+          "Flap extension · 10–30°",
+          "Below 85"
+        ]
+      ],
+      "power": [
+        [
+          "Run-up · AAFC",
+          "1,700 RPM"
+        ],
+        [
+          "Takeoff / climb",
+          "Full throttle"
+        ],
+        [
+          "Cruise · recommended ≤75%",
+          "2,100–2,700 RPM"
+        ]
+      ],
+      "links": [
+        [
+          82,
+          "172P · §4"
+        ]
+      ],
+      "climb": {
+        "labels": [
+          "Sea level",
+          "10,000 ft"
+        ],
+        "vx": [
+          "60",
+          "65"
+        ],
+        "vy": [
+          "76",
+          "71"
+        ]
+      }
+    },
+    "R": {
+      "title": "172R · standard",
+      "units": "KIAS",
+      "note": "2450 lb reference. Vx and Vy with flaps up. Confirm aircraft limits and loading.",
+      "speeds": [
+        [
+          "Nosewheel lift",
+          "55"
+        ],
+        [
+          "Initial climb · normal",
+          "70–80"
+        ],
+        [
+          "Short field · 10° at 50 ft",
+          "57"
+        ],
+        [
+          "Approach · clean",
+          "65–75"
+        ],
+        [
+          "Approach · 30°",
+          "60–70"
+        ],
+        [
+          "Short field · full flaps",
+          "62"
+        ],
+        [
+          "Go-around · 20°",
+          "55"
+        ],
+        [
+          "Flap extension · 0–10°",
+          "Below 110"
+        ],
+        [
+          "Flap extension · 10–30°",
+          "Below 85"
+        ],
+        [
+          "Vno",
+          "129"
+        ],
+        [
+          "Vne",
+          "163"
+        ],
+        [
+          "Best glide · clean, 2,450 lb",
+          "65"
+        ],
+        [
+          "Va · 2,450 / 2,000 / 1,600 lb",
+          "99 / 92 / 82"
+        ]
+      ],
+      "power": [
+        [
+          "Run-up · AAFC",
+          "1,800 RPM"
+        ],
+        [
+          "Takeoff / climb",
+          "Full throttle"
+        ],
+        [
+          "Cruise · recommended ≤80%",
+          "2,000–2,400 RPM"
+        ]
+      ],
+      "links": [
+        [
+          33,
+          "172R · §§2, 4, 5 · Fig. 5-8"
+        ]
+      ],
+      "climb": {
+        "labels": [
+          "Sea level",
+          "10,000 ft"
+        ],
+        "vx": [
+          "60",
+          "65"
+        ],
+        "vy": [
+          "79",
+          "71"
+        ]
+      },
+      "maxPercent": 80,
+      "cruiseNote": "2,450 lb with speed fairings. Subtract 2 KTAS without fairings."
+    },
+    "S": {
+      "title": "172S · standard",
+      "units": "KIAS",
+      "note": "2550 lb reference. Vx and Vy with flaps up. Confirm aircraft limits and loading.",
+      "speeds": [
+        [
+          "Nosewheel lift",
+          "55"
+        ],
+        [
+          "Initial climb · normal",
+          "75–85"
+        ],
+        [
+          "Short field · 10° at 50 ft",
+          "56"
+        ],
+        [
+          "Approach · clean",
+          "65–75"
+        ],
+        [
+          "Approach · 30°",
+          "60–70"
+        ],
+        [
+          "Short field · full flaps",
+          "61"
+        ],
+        [
+          "Go-around · 20°",
+          "60"
+        ],
+        [
+          "Flap extension · 0–10°",
+          "Below 110"
+        ],
+        [
+          "Flap extension · 10–30°",
+          "Below 85"
+        ],
+        [
+          "Vno",
+          "129"
+        ],
+        [
+          "Vne",
+          "163"
+        ],
+        [
+          "Best glide · clean, 2,550 lb",
+          "68"
+        ],
+        [
+          "Va · 2,550 / 2,200 / 1,900 lb",
+          "105 / 98 / 90"
+        ]
+      ],
+      "power": [
+        [
+          "Run-up · AAFC",
+          "1,800 RPM"
+        ],
+        [
+          "Takeoff / climb",
+          "Full throttle"
+        ],
+        [
+          "Cruise · recommended ≤75%",
+          "2,100–2,700 RPM"
+        ]
+      ],
+      "links": [
+        [
+          32,
+          "172S · §§4, 5"
+        ],
+        [
+          38,
+          "Nav III · §§2, 4, 5 · Fig. 5-8"
+        ]
+      ],
+      "climb": {
+        "labels": [
+          "Sea level",
+          "10,000 ft"
+        ],
+        "vx": [
+          "62",
+          "67"
+        ],
+        "vy": [
+          "74",
+          "72"
+        ]
+      },
+      "maxPercent": 75,
+      "cruiseNote": "2,550 lb."
+    },
+    "Arrow": {
+      "title": "PA-28R-200 · Arrow II",
+      "units": "MPH",
+      "note": "Gross weight climb figures. Confirm propeller restrictions and automatic gear operation. The school uses a lower gear extension speed than the generic manual.",
+      "speeds": [
+        [
+          "Normal rotation range",
+          "60–70"
+        ],
+        [
+          "En route climb",
+          "110"
+        ],
+        [
+          "Approach · gear & flaps down",
+          "≈90"
+        ],
+        [
+          "Gear extension · school maximum",
+          "120"
+        ],
+        [
+          "Flap extension · POH maximum",
+          "125"
+        ]
+      ],
+      "power": [
+        [
+          "Run-up",
+          "2,000 RPM"
+        ],
+        [
+          "Rated power",
+          "200 hp at 2,700 RPM"
+        ],
+        [
+          "Normal cruise · use POH MP chart",
+          "75%"
+        ],
+        [
+          "Approach · propeller",
+          "≈2,600 RPM"
+        ]
+      ],
+      "links": [
+        [
+          43,
+          "Arrow II · §§I, VII"
+        ],
+        [
+          "school",
+          "AAFC · Arrow"
+        ]
+      ],
+      "climb": {
+        "labels": [
+          "Gear down",
+          "Gear up"
+        ],
+        "vx": [
+          "85",
+          "96"
+        ],
+        "vy": [
+          "95",
+          "100"
+        ]
+      }
+    },
+    "Aztec": {
+      "title": "PA-23-250 · Aztec",
+      "units": "MPH",
+      "note": "AAFC uses a shared E/F sheet. Its Vy columns disagree (120 MPH vs 102 KIAS). Verify Vy, Vmc and single-engine limits in the aircraft POH. Use only the marked units.",
+      "speeds": [
+        [
+          "VR · school",
+          "80"
+        ],
+        [
+          "Vx",
+          "107"
+        ],
+        [
+          "Vxse",
+          "97"
+        ],
+        [
+          "Vyse",
+          "102"
+        ],
+        [
+          "Vle",
+          "150"
+        ],
+        [
+          "Vfe · ¼ / ½ / full",
+          "160 / 140 / 125"
+        ]
+      ],
+      "power": [
+        [
+          "Feather check",
+          "1,500 RPM"
+        ],
+        [
+          "Magneto check",
+          "2,000 RPM"
+        ],
+        [
+          "Climb · MP / prop",
+          "24 inHg / 2,400 RPM"
+        ],
+        [
+          "Cruise · MP / prop",
+          "22–23 inHg / 2,200–2,300 RPM"
+        ]
+      ],
+      "links": [
+        [
+          44,
+          "AAFC · Aztec E/F · p. 1"
+        ]
+      ]
+    },
+    "RV": {
+      "title": "RV-12iS",
+      "units": "KIAS",
+      "note": "AAFC figures. Use the iS flight supplement for the installed engine.",
+      "speeds": [
+        [
+          "Lift-off",
+          "55"
+        ],
+        [
+          "Vx · half flaps",
+          "60"
+        ],
+        [
+          "Vy · clean",
+          "75"
+        ],
+        [
+          "Cruise climb · clean",
+          "85"
+        ],
+        [
+          "Flap extension",
+          "Below 82"
+        ],
+        [
+          "Final · school",
+          "65"
+        ]
+      ],
+      "power": [
+        [
+          "Lane test",
+          "4,000 RPM"
+        ],
+        [
+          "Climb · max 5 min",
+          "5,800 RPM"
+        ],
+        [
+          "Maximum continuous",
+          "5,500 RPM"
+        ],
+        [
+          "Cruise · school",
+          "5,000 RPM"
+        ]
+      ],
+      "links": [
+        [
+          47,
+          "AAFC · RV-12iS · p. 3"
+        ]
+      ]
+    },
+    "AA": {
+      "title": "AA-5 · Traveler",
+      "units": "MPH",
+      "note": "Climb and glide speeds from AAFC. Rotation, approach and cruise are 1975 manual examples. Verify against this 1973 aircraft.",
+      "speeds": [
+        [
+          "Nosewheel lift · 1975",
+          "55–60"
+        ],
+        [
+          "Vx",
+          "78"
+        ],
+        [
+          "Vy",
+          "91"
+        ],
+        [
+          "Normal climb",
+          "100"
+        ],
+        [
+          "Best glide",
+          "80"
+        ],
+        [
+          "Approach · 1975",
+          "75"
+        ],
+        [
+          "Vne",
+          "190"
+        ]
+      ],
+      "power": [
+        [
+          "Run-up",
+          "1,800 RPM"
+        ],
+        [
+          "Takeoff",
+          "Full throttle"
+        ],
+        [
+          "Cruise · 1975",
+          "2,200–2,700 RPM"
+        ]
+      ],
+      "links": [
+        [
+          52,
+          "AAFC · AA-5 · p. 4"
+        ],
+        [
+          51,
+          "AA-5 · 1975 manual"
+        ]
+      ]
+    },
+    "Alpha": {
+      "title": "Alpha Trainer · 912 80 hp",
+      "units": "KIAS",
+      "note": "Verify equipment and handbook revision. Flapless landing is restricted to daytime.",
+      "speeds": [
+        [
+          "Lift-off",
+          "40–43"
+        ],
+        [
+          "Climb · clean",
+          "76"
+        ],
+        [
+          "Approach · +1",
+          "70"
+        ],
+        [
+          "Final · +2",
+          "55"
+        ],
+        [
+          "Vfe",
+          "70"
+        ],
+        [
+          "Va",
+          "96"
+        ],
+        [
+          "Vno",
+          "108"
+        ],
+        [
+          "Vne",
+          "135"
+        ]
+      ],
+      "power": [
+        [
+          "Ignition test",
+          "4,000 RPM"
+        ],
+        [
+          "Takeoff · max 5 min",
+          "5,800 RPM"
+        ],
+        [
+          "Maximum continuous",
+          "5,500 RPM"
+        ],
+        [
+          "Cruise example",
+          "5,300 RPM"
+        ],
+        [
+          "Endurance example",
+          "4,900–5,000 RPM"
+        ]
+      ],
+      "links": [
+        [
+          50,
+          "Alpha Trainer · §§1, 2, 4"
+        ]
+      ]
+    }
+  },
+  "cruiseTables": {
+    "R": {
+      "2000": [
+        [
+          2250,
+          null,
+          null,
+          null,
+          79,
+          115,
+          9,
+          74,
+          114,
+          8.5
+        ],
+        [
+          2200,
+          79,
+          112,
+          9.1,
+          74,
+          112,
+          8.5,
+          70,
+          111,
+          8
+        ],
+        [
+          2100,
+          69,
+          107,
+          7.9,
+          65,
+          106,
+          7.5,
+          62,
+          105,
+          7.1
+        ],
+        [
+          2000,
+          61,
+          101,
+          7,
+          58,
+          99,
+          6.6,
+          55,
+          97,
+          6.4
+        ],
+        [
+          1900,
+          54,
+          94,
+          6.2,
+          51,
+          91,
+          5.9,
+          50,
+          89,
+          5.8
+        ]
+      ],
+      "4000": [
+        [
+          2300,
+          null,
+          null,
+          null,
+          79,
+          117,
+          9.1,
+          75,
+          117,
+          8.6
+        ],
+        [
+          2250,
+          80,
+          115,
+          9.2,
+          75,
+          114,
+          8.6,
+          70,
+          114,
+          8.1
+        ],
+        [
+          2200,
+          75,
+          112,
+          8.6,
+          70,
+          111,
+          8.1,
+          66,
+          110,
+          7.6
+        ],
+        [
+          2100,
+          66,
+          106,
+          7.6,
+          62,
+          105,
+          7.1,
+          59,
+          103,
+          6.8
+        ],
+        [
+          2000,
+          58,
+          100,
+          6.7,
+          55,
+          98,
+          6.4,
+          53,
+          95,
+          6.2
+        ],
+        [
+          1900,
+          52,
+          92,
+          6,
+          50,
+          90,
+          5.8,
+          49,
+          87,
+          5.6
+        ]
+      ],
+      "6000": [
+        [
+          2350,
+          null,
+          null,
+          null,
+          80,
+          120,
+          9.2,
+          75,
+          119,
+          8.6
+        ],
+        [
+          2300,
+          80,
+          117,
+          9.2,
+          75,
+          117,
+          8.6,
+          71,
+          116,
+          8.1
+        ],
+        [
+          2250,
+          76,
+          115,
+          8.7,
+          71,
+          114,
+          8.1,
+          67,
+          113,
+          7.7
+        ],
+        [
+          2200,
+          71,
+          112,
+          8.1,
+          67,
+          111,
+          7.7,
+          64,
+          109,
+          7.3
+        ],
+        [
+          2100,
+          63,
+          105,
+          7.2,
+          60,
+          104,
+          6.9,
+          57,
+          101,
+          6.6
+        ],
+        [
+          2000,
+          56,
+          98,
+          6.4,
+          53,
+          96,
+          6.2,
+          52,
+          93,
+          6
+        ]
+      ],
+      "8000": [
+        [
+          2400,
+          null,
+          null,
+          null,
+          80,
+          122,
+          9.2,
+          76,
+          121,
+          8.7
+        ],
+        [
+          2350,
+          81,
+          120,
+          9.3,
+          76,
+          119,
+          8.7,
+          71,
+          118,
+          8.2
+        ],
+        [
+          2300,
+          76,
+          117,
+          8.7,
+          71,
+          116,
+          8.2,
+          68,
+          115,
+          7.8
+        ],
+        [
+          2200,
+          68,
+          111,
+          7.7,
+          64,
+          110,
+          7.3,
+          61,
+          107,
+          7
+        ]
+      ]
+    },
+    "S": {
+      "2000": [
+        [
+          2550,
+          83,
+          117,
+          11.1,
+          77,
+          118,
+          10.5,
+          72,
+          117,
+          9.9
+        ],
+        [
+          2500,
+          78,
+          115,
+          10.6,
+          73,
+          115,
+          9.9,
+          68,
+          115,
+          9.4
+        ],
+        [
+          2400,
+          69,
+          111,
+          9.6,
+          64,
+          110,
+          9,
+          60,
+          109,
+          8.5
+        ],
+        [
+          2300,
+          61,
+          105,
+          8.6,
+          57,
+          104,
+          8.1,
+          53,
+          102,
+          7.7
+        ],
+        [
+          2200,
+          53,
+          99,
+          7.7,
+          50,
+          97,
+          7.3,
+          47,
+          95,
+          6.9
+        ],
+        [
+          2100,
+          47,
+          92,
+          6.9,
+          44,
+          90,
+          6.6,
+          42,
+          89,
+          6.3
+        ]
+      ],
+      "4000": [
+        [
+          2600,
+          83,
+          120,
+          11.1,
+          77,
+          120,
+          10.4,
+          72,
+          119,
+          9.8
+        ],
+        [
+          2550,
+          79,
+          118,
+          10.6,
+          73,
+          117,
+          9.9,
+          68,
+          117,
+          9.4
+        ],
+        [
+          2500,
+          74,
+          115,
+          10.1,
+          69,
+          115,
+          9.5,
+          64,
+          114,
+          8.9
+        ],
+        [
+          2400,
+          65,
+          110,
+          9.1,
+          61,
+          109,
+          8.5,
+          57,
+          107,
+          8.1
+        ],
+        [
+          2300,
+          58,
+          104,
+          8.2,
+          54,
+          102,
+          7.7,
+          51,
+          101,
+          7.3
+        ],
+        [
+          2200,
+          51,
+          98,
+          7.4,
+          48,
+          96,
+          7,
+          45,
+          94,
+          6.7
+        ],
+        [
+          2100,
+          45,
+          91,
+          6.6,
+          42,
+          89,
+          6.4,
+          40,
+          87,
+          6.1
+        ]
+      ],
+      "6000": [
+        [
+          2650,
+          83,
+          122,
+          11.1,
+          77,
+          122,
+          10.4,
+          72,
+          121,
+          9.8
+        ],
+        [
+          2600,
+          78,
+          120,
+          10.6,
+          73,
+          119,
+          9.9,
+          68,
+          118,
+          9.4
+        ],
+        [
+          2500,
+          70,
+          115,
+          9.6,
+          65,
+          114,
+          9,
+          60,
+          112,
+          8.5
+        ],
+        [
+          2400,
+          62,
+          109,
+          8.6,
+          57,
+          108,
+          8.2,
+          54,
+          106,
+          7.7
+        ],
+        [
+          2300,
+          54,
+          103,
+          7.8,
+          51,
+          101,
+          7.4,
+          48,
+          99,
+          7
+        ],
+        [
+          2200,
+          48,
+          96,
+          7.1,
+          45,
+          94,
+          6.7,
+          43,
+          92,
+          6.4
+        ]
+      ],
+      "8000": [
+        [
+          2700,
+          83,
+          125,
+          11.1,
+          77,
+          124,
+          10.4,
+          71,
+          123,
+          9.7
+        ],
+        [
+          2650,
+          78,
+          122,
+          10.5,
+          72,
+          122,
+          9.9,
+          67,
+          120,
+          9.3
+        ],
+        [
+          2600,
+          74,
+          120,
+          10,
+          68,
+          119,
+          9.4,
+          64,
+          117,
+          8.9
+        ],
+        [
+          2500,
+          65,
+          114,
+          9.1,
+          61,
+          112,
+          8.6,
+          57,
+          111,
+          8.1
+        ],
+        [
+          2400,
+          58,
+          108,
+          8.2,
+          54,
+          106,
+          7.8,
+          51,
+          104,
+          7.4
+        ],
+        [
+          2300,
+          52,
+          101,
+          7.5,
+          48,
+          99,
+          7.1,
+          46,
+          97,
+          6.8
+        ],
+        [
+          2200,
+          46,
+          94,
+          6.8,
+          43,
+          92,
+          6.5,
+          41,
+          90,
+          6.2
+        ]
+      ]
+    }
+  },
+  "refURLs": {
+    "23": "https://airamericafc.com/wp-content/uploads/2026/05/AAFC-Weight-and-Balance-List-05.27.2026.pdf",
+    "25": "https://airamericafc.com/wp-content/uploads/2024/03/N9810G_-N172GT-C172L-OM-1971.pdf",
+    "26": "https://airamericafc.com/wp-content/uploads/2024/03/N64875-C172P-PIM-1982.pdf",
+    "30": "https://airamericafc.com/wp-content/uploads/2024/03/N9850V-C172M-OM-1974.pdf",
+    "32": "https://www.flighttest.net/POH_Files/POH_C172S_2004.pdf",
+    "33": "https://airamericafc.com/wp-content/uploads/2024/03/N702GR_-N725MH-C172R-PIM-1998-1999.pdf",
+    "38": "https://airamericafc.com/wp-content/uploads/2024/03/N112PZ_-N1419D_-N469MB_-N567DD_-N6186V-172S-Nav-III-PIM-2005-2008.pdf",
+    "43": "https://airamericafc.com/wp-content/uploads/2024/03/N75153-PA-28R-200-Arrow-II-POH-1976.pdf",
+    "44": "https://airamericafc.com/wp-content/uploads/2024/03/05.-PA-23-250-Piper-Aztec-Checklist-Vol.-2-PDF-09.19.2023.pdf",
+    "47": "https://airamericafc.com/wp-content/uploads/2026/07/08.-VANS-RV12iS-Checklist-Vol.-1-PDF-07.02.2026-1.pdf",
+    "50": "https://airamericafc.com/wp-content/uploads/2025/03/N529AT-N528AT-PIPISTREL-ALPHA-TRAINER-LSA-POH-2024.pdf",
+    "51": "https://www.yankee-aviation.com/docs/AA5%20POH.pdf",
+    "52": "https://airamericafc.com/wp-content/uploads/2025/12/07.-Grumman-AA-5-Checklist-Vol.-1-11.04.2025.pdf",
+    "75": "https://www.aeroelectric.com/Reference_Docs/Cessna/cessna-poh/Cessna_172_C172M_1975_Owners_Manual_scanned_pilotinside.pdf",
+    "76": "https://clearviewflyingclub.com/wp-content/uploads/2023/07/POH-1976-Cessna-172M-Knots.pdf",
+    "82": "https://kcaeroacademy.com/wp-content/uploads/2025/07/N65624-C172P-POH.pdf"
+  }
+}

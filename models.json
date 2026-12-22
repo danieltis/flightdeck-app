@@ -1,0 +1,347 @@
+{
+  "172L": {
+    "arms": {
+      "fuel1": 48,
+      "fuel2": 48,
+      "seat0": 37,
+      "seat1": 37,
+      "seat2": 73,
+      "seat3": 73,
+      "bag1": 95
+    },
+    "limits": [
+      [
+        1,
+        35,
+        47.3
+      ],
+      [
+        1950,
+        35,
+        47.3
+      ],
+      [
+        2300,
+        38.5,
+        47.3
+      ]
+    ],
+    "ref": "Cessna standard seats · Normal category · Front seat 37 in is an average. Adjust for actual position. Bags centered. 1971 OM §IV and FAA 3A12 VI. Check oil basis.",
+    "density": 6
+  },
+  "172M": {
+    "arms": {
+      "fuel1": 48,
+      "fuel2": 48,
+      "seat0": 37,
+      "seat1": 37,
+      "seat2": 73,
+      "seat3": 73,
+      "bag1": 95,
+      "bag2": 123
+    },
+    "limits": [
+      [
+        1,
+        35,
+        47.3
+      ],
+      [
+        1950,
+        35,
+        47.3
+      ],
+      [
+        2300,
+        38.5,
+        47.3
+      ]
+    ],
+    "ref": "Cessna standard seats · Normal category · Front seat 37 in is an average. Adjust for actual position. Bags centered. 172M §2/6 and FAA 3A12 VII. Confirm aft baggage area installed.",
+    "density": 6
+  },
+  "172P": {
+    "arms": {
+      "fuel1": 48,
+      "fuel2": 48,
+      "seat0": 37,
+      "seat1": 37,
+      "seat2": 73,
+      "seat3": 73,
+      "bag1": 95,
+      "bag2": 123
+    },
+    "limits": [
+      [
+        1,
+        35,
+        47.3
+      ],
+      [
+        1950,
+        35,
+        47.3
+      ],
+      [
+        2400,
+        39.5,
+        47.3
+      ]
+    ],
+    "ref": "Cessna standard seats · Normal category · Front seat 37 in is an average. Adjust for actual position. Bags centered. 172P POH §2/6.",
+    "density": 6
+  },
+  "172S": {
+    "arms": {
+      "fuel1": 48,
+      "fuel2": 48,
+      "seat0": 37,
+      "seat1": 37,
+      "seat2": 73,
+      "seat3": 73,
+      "bag1": 95,
+      "bag2": 123
+    },
+    "limits": [
+      [
+        1,
+        35,
+        47.3
+      ],
+      [
+        1950,
+        35,
+        47.3
+      ],
+      [
+        2550,
+        41,
+        47.3
+      ]
+    ],
+    "ref": "Cessna standard seats · Normal category · Front seat 37 in is an average. Adjust for actual position. Bags centered. 172S PIM §2/6.",
+    "density": 6
+  },
+  "172R": {
+    "arms": {
+      "fuel1": 48,
+      "fuel2": 48,
+      "seat0": 37,
+      "seat1": 37,
+      "seat2": 73,
+      "seat3": 73,
+      "bag1": 95,
+      "bag2": 123
+    },
+    "limits": [
+      [
+        1,
+        35,
+        47.3
+      ],
+      [
+        1950,
+        35,
+        47.3
+      ],
+      [
+        2450,
+        40,
+        47.3
+      ]
+    ],
+    "ref": "Cessna standard seats · Normal category · Front seat 37 in is an average. Adjust for actual position. Bags centered. 172R PIM §2/6 and FAA 3A12 XI.",
+    "density": 6,
+    "variants": {
+      "MK172-72-01": [
+        [
+          1,
+          35,
+          47.3
+        ],
+        [
+          1950,
+          35,
+          47.3
+        ],
+        [
+          2550,
+          41,
+          47.3
+        ]
+      ]
+    }
+  },
+  "Arrow II": {
+    "arms": {
+      "fuel1": 95,
+      "fuel2": 95,
+      "seat0": 80.5,
+      "seat1": 80.5,
+      "seat2": 118.1,
+      "seat3": 118.1,
+      "bag1": 142.8
+    },
+    "limits": [
+      [
+        1800,
+        80,
+        93
+      ],
+      [
+        2300,
+        82,
+        93
+      ],
+      [
+        2650,
+        87.3,
+        93
+      ]
+    ],
+    "ref": "PA-28R-200 VB-560 §3 and VB-549 §5. Gear down totals. Gear up adds 819 lb·in. Use empty data including oil.",
+    "density": 6,
+    "gearUpMoment": 819
+  },
+  "Aztec E": {
+    "arms": {
+      "fuel1": 113,
+      "fuel2": 113,
+      "seat0": 89,
+      "seat1": 89,
+      "seat2": 126,
+      "seat3": 126,
+      "seat4": 157,
+      "seat5": 157,
+      "bag1": 10,
+      "bag2": 183
+    },
+    "limits": [
+      [
+        3250,
+        85.7,
+        100.5
+      ],
+      [
+        5000,
+        97,
+        100.5
+      ],
+      [
+        5200,
+        99,
+        100.5
+      ]
+    ],
+    "ref": "PA-23-250 Report 1630 Part 1 and loading tables · Non-turbo, standard tanks only. FSP shows 3 seats. Verify installed seat positions. A = nose, B = rear. Check 4400 lb zero fuel and 4940 lb landing limits.",
+    "density": 6,
+    "maxZeroFuelLb": 4400,
+    "maxLandingLb": 4940
+  },
+  "Aztec F": {
+    "arms": {
+      "fuel1": 113,
+      "fuel2": 113,
+      "seat0": 89,
+      "seat1": 89,
+      "seat2": 126,
+      "seat3": 126,
+      "seat4": 157,
+      "seat5": 157,
+      "bag1": 10,
+      "bag2": 183
+    },
+    "limits": [
+      [
+        3540,
+        87.6,
+        100.5
+      ],
+      [
+        5000,
+        97,
+        100.5
+      ],
+      [
+        5200,
+        99,
+        100.5
+      ]
+    ],
+    "ref": "PA-23-250 Report 1948 §2/6 · Non-turbo, standard tanks only. FSP shows 3 seats. Verify installed seat positions. A = nose, B = rear. Check 4400 lb zero fuel and 4940 lb landing limits.",
+    "density": 6,
+    "maxZeroFuelLb": 4400,
+    "maxLandingLb": 4940
+  },
+  "RV-12iS": {
+    "arms": {
+      "fuel1": 100.83,
+      "fuel2": 100.83,
+      "seat0": 78.85,
+      "seat1": 78.85,
+      "bag1": 114.42
+    },
+    "limits": [
+      [
+        1,
+        80.49,
+        85.39
+      ],
+      [
+        1320,
+        80.49,
+        85.39
+      ]
+    ],
+    "ref": "Van’s VAD-10003 Rev 13 §6.5 · RV-12iS, centered baggage.",
+    "density": 6
+  },
+  "AA-5 Traveler": {
+    "arms": {
+      "fuel1": 90.9,
+      "fuel2": 90.9,
+      "seat0": 90.6,
+      "seat1": 90.6,
+      "seat2": 126,
+      "seat3": 126,
+      "bag1": 148
+    },
+    "limits": [
+      [
+        1700,
+        80,
+        90.1
+      ],
+      [
+        2200,
+        87.25,
+        90.1
+      ]
+    ],
+    "ref": "FAA A16EA §I · Normal, seats upright, 37 gal standard tanks. Check oil basis.",
+    "density": 6
+  },
+  "Alpha Trainer": {
+    "arms": {
+      "fuel1": 44,
+      "fuel2": 44,
+      "seat0": 10.3,
+      "seat1": 10.3,
+      "bag1": 46
+    },
+    "limits": [
+      [
+        1,
+        10.433070866141733,
+        14.330708661417324
+      ],
+      [
+        1212,
+        10.433070866141733,
+        14.330708661417324
+      ]
+    ],
+    "ref": "POH-162-00-40-050 §2/6. Confirm fuel density and actual baggage position (table 46 in, example 1160 mm).",
+    "density": ""
+  }
+}
